@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkTrack | Work Order Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>WorkTrack</h1>
+        <p>Work Order Management System</p>
+    </header>
+
+    <main>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total Orders</h3>
+                <h2 id="totalOrders">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <h2 id="pendingOrders">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>In Progress</h3>
+                <h2 id="progressOrders">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <h2 id="completedOrders">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Create Work Order -->
+        <section class="panel">
+            <h2>Create Work Order</h2>
+
+            <form id="orderForm">
+
+                <input type="text" id="taskName"
+                    placeholder="Task Name" required>
+
+                <input type="date" id="deadline" required>
+
+                <select id="priority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <button type="submit">+ Add Order</button>
+
+            </form>
+        </section>
+
+        <!-- Work Order Table -->
+        <section class="panel">
+
+            <h2>Work Orders</h2>
+
+            <input type="search" id="searchInput"
+                placeholder="Search work orders...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Task Name</th>
+                        <th>Deadline</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="orderTable">
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>WorkTrack | Production Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
